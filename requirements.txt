@@ -1,0 +1,18 @@
+langchain
+langchain langgraph 
+langchain-text-splitters
+langchain_openai langchain_core langgraph
+ipython
+langchain_openai 
+langchain_core 
+langgraph 
+langgraph-supervisor
+langchain
+langgraph
+langgraph-supervisor
+langchain.document_loaders
+langchain-community 
+pdf2image 
+pytesseract 
+pypdfium2 
+PyPDF2
